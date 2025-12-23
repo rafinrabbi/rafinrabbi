@@ -41,11 +41,6 @@ I am motivated to pursue **doctoral-level research**, with the long-term goal of
 - ICECE 2024 – Wildfire prediction  
 - ICECCME 2023 – Plant disease classification  
 
-### **Under Review**
-- **C²**: Contrastive Pretraining for Uncertainty-Aware OOD Detection (WACV Workshop, First Author)  
-- **SE-CCT**: Deepfake Image Detection (First Author)  
-- **ACEPNet**: Energy Consumption Prediction (IEEE TGRS)
-
 ---
 
 ## 🚀 Selected Projects
@@ -86,15 +81,12 @@ I am motivated to pursue **doctoral-level research**, with the long-term goal of
 
 ## 📊 GitHub Statistics
 
+
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=rafinrabbi&show_icons=true&count_private=true&include_all_commits=true&hide_rank=false" 
-    height="165"
-  />
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafinrabbi&layout=compact&langs_count=8" 
-    height="165"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=rafinrabbi&show_icons=true&theme=default" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafinrabbi&layout=compact" height="160"/>
 </p>
+
+---
 
 > *“Research is not about bigger models, but about deeper understanding.”*
